@@ -126,14 +126,19 @@ Opens at `http://localhost:8501`.
 
 ## 📁 Project Structure
 
+```text
 machine_health_predictor/
-├── machine_health_predictor.py # Data generation, training, evaluation
-├── app.py # Streamlit frontend + Gemini integration
+├── machine_health_predictor.py      # Data generation, training, evaluation
+├── app.py                           # Streamlit frontend + Gemini integration
 ├── requirements.txt
-├── model.pkl / label_encoder.pkl / feature_cols.pkl
-├── feature_importance.png / confusion_matrix.png
+├── model.pkl
+├── label_encoder.pkl
+├── feature_cols.pkl
+├── feature_importance.png
+├── confusion_matrix.png
 ├── project_report.txt
 └── screenshots/
+```
 
 
 ---
