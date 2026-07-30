@@ -1,0 +1,36 @@
+MACHINE HEALTH PREDICTOR - PROJECT REPORT
+==================================================
+
+Problem Statement:
+Predict whether an industrial machine is likely to fail
+based on sensor readings (temperature, vibration, pressure,
+rotational speed, and tool wear), enabling proactive
+maintenance scheduling.
+
+Model Used: Random Forest Classifier
+Test Accuracy: 81.50%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+  No Failure       0.85      0.85      0.85       246
+     Failure       0.76      0.75      0.76       154
+
+    accuracy                           0.81       400
+   macro avg       0.80      0.80      0.80       400
+weighted avg       0.81      0.81      0.81       400
+
+Top Features Influencing Failure Prediction:
+             Feature  Importance
+      Vibration_mm_s    0.430575
+       Tool_Wear_min    0.185496
+       Temperature_C    0.140964
+        Pressure_PSI    0.116085
+Rotational_Speed_RPM    0.102500
+Machine_Type_Encoded    0.024380
+
+Conclusion:
+The model successfully predicts machine failure using sensor
+data, identifying the most influential sensor readings. This
+approach can help schedule proactive maintenance, reducing
+unexpected downtime in industrial/embedded systems.
